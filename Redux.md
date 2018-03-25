@@ -18,6 +18,8 @@
 * [Redux入門【ダイジェスト版】10分で理解するReduxの基礎](https://qiita.com/kiita312/items/49a1f03445b19cf407b7)
   * Action,Reducersなどステップごとにまとまっているのでわかりやすい
 * [Reduxオリジナルドキュメント](https://redux.js.org/)
+* [React-Native導入（redux）](https://qiita.com/clocker/items/331f20c02cc0d01be062)
+  * [サンプルコード](https://github.com/hoangvx/react-native-redux)
 
 ### サンプルコード
 * [Reduxの最小構成](https://github.com/maechabin/redux-sample/blob/master/src/app.jsx)
