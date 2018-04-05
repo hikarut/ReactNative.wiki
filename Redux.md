@@ -32,3 +32,4 @@
 $ npm install --save react-redux
 $ npm install --save redux
 ```
+※reduxはreact(react native)とは関係ないアーキテクチャ。それをreactで使えるようにする(viewと連動させる)のがreact-redux
