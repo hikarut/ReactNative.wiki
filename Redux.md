@@ -20,6 +20,9 @@
 * [Reduxオリジナルドキュメント](https://redux.js.org/)
 * [React-Native導入（redux）](https://qiita.com/clocker/items/331f20c02cc0d01be062)
   * [サンプルコード](https://github.com/hoangvx/react-native-redux)
+* react-navigation redux
+  * [redux + react-navigation](https://qiita.com/kazuyuka76/items/6295e5ee282e5ba494a1)
+  * [Redux integration · React Navigation](https://reactnavigation.org/docs/redux-integration.html)
 
 ### サンプルコード
 * [Reduxの最小構成](https://github.com/maechabin/redux-sample/blob/master/src/app.jsx)
